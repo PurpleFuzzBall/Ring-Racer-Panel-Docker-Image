@@ -41,3 +41,8 @@ ENV USER=container HOME=/home/container RINGRACERSWADDIR=/ringracers
 WORKDIR /home/container
 
 CMD ["/bin/bash"]
+
+COPY entrypoint.sh /entrypoint.sh
+RUN chmod +x /entrypoint.sh
+
+ENTRYPOINT ["/bin/bash", "/entrypoint.sh"]
