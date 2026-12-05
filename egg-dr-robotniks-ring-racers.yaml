@@ -31,7 +31,7 @@ startup_commands:
 config:
   files: {  }
   startup:
-    done: 'Entering main game loop...'
+    done: 'DEDICATED: No nodes at round start, idling...'
   logs:
     custom: false
     location: logs/latest.log

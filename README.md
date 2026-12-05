@@ -22,7 +22,7 @@ Built automatically from source via GitHub Actions on `ghcr.io/purplefuzzball/ri
 
 ## Server Directory Layout
 
-On initial installation, the Egg generates a clean directory structure inside `/home/container` without overwriting existing files on reinstall:
+On initial installation,:
 
 ```text
 /home/container/
@@ -35,6 +35,6 @@ On initial installation, the Egg generates a clean directory structure inside `/
 
 Credits
 
-• Game: [Kart Krew Dev](https://gitlab.com/kart-krew-dev) — Dr. Robotnik's Ring Racers
-• Original Docker Build Reference: [Benchi99](https://github.com/benchi99)
+• Game: Kart Krew Dev — Dr. Robotnik's Ring Racers
+• Original Docker Build Reference: Benchi99
 • Pelican Egg & Multi-Version Image: purplefuzzball
